@@ -2,7 +2,7 @@
 
 Procedural 3D scenes, Draco-compressed glTF (`GLB`) models, and self-contained full-viewport `<model-viewer>` web viewers built with pure Blender Python and NumPy.
 
-Live viewers: [ajaydandge.dev/playing-with-blender](https://ajaydandge.dev/playing-with-blender/) (`tree/`, `vase/`, `scene/`).
+Live viewers: [blender.ajaydandge.dev](https://blender.ajaydandge.dev/) (`tree/`, `vase/`, `scene/`).
 
 ## Setup
 
